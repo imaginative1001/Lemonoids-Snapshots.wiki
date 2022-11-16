@@ -14,3 +14,4 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | --- | --- | --- |
 | 1  | Name  | Instruction |
 | 1  | Name  | Instruction |
+| 1  | Name  | Instruction |
