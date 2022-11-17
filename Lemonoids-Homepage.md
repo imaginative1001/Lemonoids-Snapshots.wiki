@@ -49,16 +49,15 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | 12 | Lemonoid Millionaire | Collect 20K coins |
 | 13 | Lemonoid Billionaire | Collect 50K coins |
 | 14 | Twitter Hunter | Collect 100K coins |
-| ... | None | *I'm still updating this lol* |
 
 ## Player Ranks (unbalanced)
-This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game. Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
+This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game. Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
 
-|Rank ID|Rank Name|XP to unlock|
-|---|---|---|
-|1|Beginner|Undefined|
-|2|Bronze I|500|
-|3|Bronze II|1000|
+|Rank ID|Rank Name|XP to unlock|Achievement earned|Reward (estimation)|
+|---|---|---|---|---|
+|1|Beginner|Undefined|None||
+|2|Bronze I|500|||
+|3|Bronze II|1000|||
 |4|Bronze III|1500|
 |5|Sliver I|2000|
 |6|Bronze III|1500|
