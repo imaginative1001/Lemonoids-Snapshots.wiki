@@ -2,14 +2,33 @@ NOTE: This page is being updated to match the current version of the game (Snaps
 ***
 
 # Lemonoids 2
-A simple fan-made game that I made when I was in secondary school. Most of the ideas are taking inspiration of Griffpatch and the rest are by myself. If you want to know more about how this game works, this is the place. Here I wrote all the information about this game, explaining how most of the features work, and answering most of the questions that you may have been thinking about.
+A simple fan-made game that I made when I was in secondary school. Most of the ideas are taking inspiration of Griffpatch and the rest are by myself. There's not much effort put into this game, but yeah, you know that the reason I joined GitHub was because this. If you want to know more about how this game works, this is the place. Here I wrote all the information about this project, explaining how most of the features work, and answering some of the questions that you may have been thinking about it.
 
-There are a few different categories that I'll be going through:
+There are a few different categories that I'll be going through in this page:
+* Game Instructions
 * Achievements
-* Player Ranks
+* Player Ranks (unbalanced)
 * Player Skins
 * Save Code & Account Creation
 * Story Mode (future updates)
+
+## Game Instructions
+It wasn't worth to mention it here because the game is so simple, but I'ma talk about it again for you guys.
+
+*large inhale intensifies trying to memorize all of the controls then writing all of them down*
+
+|Action|Instructions (Computer/PC)|Instructions (Mobile)|
+|---|---|---|
+|Player Movement|Use WASD keys to move, mouse to rotate|Drag the bottom right stick to move & change direction|
+|Shooting lasers|Click & hold on the screen|Drag the bottom left stick to shoot & change direction|
+|Starting a new game|Click "Start Game" => "Singleplayer"|Same as PC|
+|Commit suicide (dying)|Crash onto a lemon with low HP|Same as PC|
+|Buy items from the Shop|Click "The Shop" => Select/click on a item you haven't bought|Same as PC|
+|Equipping a Skin|Click "The Shop" => Select/click on a item you already bought|Same as PC|
+|Enable Mobile Controls|Not recommend, so I rather not|Go to "Settings" => Flip the switch that says "Mobile Controls"|
+|Saving a Game|Either quit the game or stop the project (click **red stop button**)|Same as PC|
+
+When you save a game, the save code will automatically stop updating itself, then it will load in a list containing the code for you to copy. If you want to continue with that previously saved data, paste the save code, and the game will extract the data from the string. Once it's done, it will plugin the data to the corresponding variables, and you are done. I will cover that process later in the future categories, you just need to know that first. You can find help for other actions yourself by exploring lol.
 
 ## Achievements
 This feature is self-explanatory. To access it, click on the trophy button on the top left of the screen. To get an achievement, complete the goal that it has given you, and once you are done, you will claim that achievement. In return it will give you **250XP** as a bonus. There are a total of 31 achievements as for now (note that I'm pretty bad at naming stuffs like these ones):
@@ -22,7 +41,7 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | 4  | Lemonoid Sniper | Kill 200 lemons in total |
 | 5  | Lemonoid Destructor | Kill 450 lemons in total |
 | 6  | Lemonoid Master | Kill 750 lemons in total |
-| 7  | Brutal Lemonhunter | Kill 1250 lemons in total |
+| 7  | Space Lemonade | Kill 1250 lemons in total |
 | 8  | Way Too Sour | Kill 1680 lemons in total |
 | 9  | First Step | Collect 1K coins |
 | 10 | Thousand Pennies | Collect 5K coins |
@@ -33,12 +52,27 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | ... | None | *I'm still updating this lol* |
 
 ## Player Ranks (unbalanced)
-This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game.
+This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game. Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
 
 |Rank ID|Rank Name|XP to unlock|
 |---|---|---|
 |1|Beginner|Undefined|
 |2|Bronze I|500|
 |3|Bronze II|1000|
-|...|...|...|
-|36|Mythical|Undefined|
+|4|Bronze III|1500|
+|5|Sliver I|2000|
+|6|Bronze III|1500|
+|7|Bronze III|1500|
+|8|Bronze III|1500|
+|9|Bronze III|1500|
+|10|Bronze III|1500|
+|11|Bronze III|1500|
+|12|Bronze III|1500|
+|13|Bronze III|1500|
+|14|Bronze III|1500|
+|15|Bronze III|1500|
+|16|Bronze III|1500|
+|17|Bronze III|1500|
+|18|Bronze III|1500|
+|19|...|...|
+|36|Mythical|Undefined/unknown|
