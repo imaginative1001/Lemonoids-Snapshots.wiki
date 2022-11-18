@@ -1,4 +1,6 @@
-NOTE: This page is being updated to match the current version of the game (Snapshot 01w06a-build5) so if there were any mistakes or there is something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please don't get angry on me xD)
+> NOTE: This page is being updated to match the current version of the game (Snapshot 01w06a-build5) so if there were any mistakes or there is 
+> something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please 
+> don't get angry on me xD)
 ***
 
 # Lemonoids 2
@@ -26,7 +28,7 @@ It wasn't worth to mention it here because the game is so simple, but I'ma talk 
 |Buy items from the Shop|Click "The Shop" => Select/click on a item you haven't bought|Same as PC|
 |Equipping a Skin|Click "The Shop" => Select/click on a item you already bought|Same as PC|
 |Enable Mobile Controls|Not recommend, so I rather not|Go to "Settings" => Flip the switch that says "Mobile Controls"|
-|Saving a Game|Either quit the game or stop the project (click **red stop button**)|Same as PC|
+|Saving a Game|Either quit the game (**quit button**) or stop the project (click **red stop button**)|Same as PC|
 
 When you save a game, the save code will automatically stop updating itself, then it will load in a list containing the code for you to copy. If you want to continue with that previously saved data, paste the save code, and the game will extract the data from the string. Once it's done, it will plugin the data to the corresponding variables, and you are done. I will cover that process later in the future categories, you just need to know that first. You can find help for other actions yourself by exploring lol.
 
