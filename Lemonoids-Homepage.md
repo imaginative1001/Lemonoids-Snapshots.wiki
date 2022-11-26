@@ -57,23 +57,24 @@ This feature is what you may have seen in most of the other games, where you hav
 
 |Rank ID|Rank Name|XP to unlock|Achievement earned|Reward (estimation)|
 |---|---|---|---|---|
-|1|Beginner|Undefined|None||
-|2|Bronze I|500|||
-|3|Bronze II|1000|||
+|1|Beginner|Undefined|
+|2|Bronze I|500|
+|3|Bronze II|1000|
 |4|Bronze III|1500|
 |5|Sliver I|2000|
-|6|Bronze III|1500|
-|7|Bronze III|1500|
-|8|Bronze III|1500|
-|9|Bronze III|1500|
-|10|Bronze III|1500|
-|11|Bronze III|1500|
-|12|Bronze III|1500|
-|13|Bronze III|1500|
-|14|Bronze III|1500|
-|15|Bronze III|1500|
-|16|Bronze III|1500|
-|17|Bronze III|1500|
-|18|Bronze III|1500|
-|19|...|...|
+|6|Sliver II|3000|
+|7|Sliver III|4000|
+|8|Gold I|5000|
+|9|Gold II|7500|
+|10|Diamond I|10000|
+|11|Diamond II|12000|
+|12|Diamond III|15000|
+|13|Plantium I|17500|
+|14|Plantium II|20000|
+|15|Plantium III|25000|
+|16|Plantium IV|30000|
+|17|Amethyst I|40000|
+|18|Amethyst II|50000|
+|18|Amethyst II|50000|
+|5|...|...|
 |36|Mythical|Undefined/unknown|
