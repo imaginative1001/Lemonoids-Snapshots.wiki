@@ -75,6 +75,16 @@ This feature is what you may have seen in most of the other games, where you hav
 |16|Plantium IV|30000|
 |17|Amethyst I|40000|
 |18|Amethyst II|50000|
+|18|Amethyst II|65000|
+|18|Amethyst II|80000|
+|18|Amethyst II|100000|
+|18|Amethyst II|120000|
+|18|Amethyst II|150000|
+|18|Amethyst II|195000|
 |18|Amethyst II|50000|
+|18|Amethyst II|50000|
+|18|Amethyst II|50000|
+|18|Amethyst II|50000|
+
 |5|...|...|
 |36|Mythical|Undefined/unknown|
