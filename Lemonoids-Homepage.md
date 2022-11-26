@@ -62,10 +62,10 @@ Note that the table is unfinished and will be updated to match the current updat
 |1|Beginner|Undefined|None|None|
 |2|Bronze I|500|None|10XP; 120 coins|
 |3|Bronze II|1000|None|10XP; 200 coins|
-|4|Bronze III|1500|At the Starting Line|250Xp; 500 coins|
+|4|Bronze III|1500|**At the Starting Line**|250Xp; 500 coins|
 |5|Sliver I|2000|None|20XP; 270 coins|
 |6|Sliver II|3000|None|25XP; 270 coins|
-|7|Sliver III|4000|Metal Crusher|250XP; 550 coins|
+|7|Sliver III|4000|**Metal Crusher**|250XP; 550 coins|
 |8|Gold I|5000|||
 |9|Gold II|7500|||
 |10|Diamond I|10000|||
