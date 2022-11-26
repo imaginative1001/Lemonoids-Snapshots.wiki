@@ -53,38 +53,45 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | 14 | Twitter Hunter | Collect 100K coins |
 
 ## Player Ranks (unbalanced)
-This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game. Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
+This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game (not counting Beginner rank). Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
+
+Note that the table is unfinished and will be updated to match the current updates. Soon it will also be finished for you all to read 👍 
 
 |Rank ID|Rank Name|XP to unlock|Achievement earned|Reward (estimation)|
 |---|---|---|---|---|
-|1|Beginner|Undefined|
-|2|Bronze I|500|
-|3|Bronze II|1000|
-|4|Bronze III|1500|
-|5|Sliver I|2000|
-|6|Sliver II|3000|
-|7|Sliver III|4000|
-|8|Gold I|5000|
-|9|Gold II|7500|
-|10|Diamond I|10000|
-|11|Diamond II|12000|
-|12|Diamond III|15000|
-|13|Plantium I|17500|
-|14|Plantium II|20000|
-|15|Plantium III|25000|
-|16|Plantium IV|30000|
-|17|Amethyst I|40000|
-|18|Amethyst II|50000|
-|18|Amethyst II|65000|
-|18|Amethyst II|80000|
-|18|Amethyst II|100000|
-|18|Amethyst II|120000|
-|18|Amethyst II|150000|
-|18|Amethyst II|195000|
-|18|Amethyst II|50000|
-|18|Amethyst II|50000|
-|18|Amethyst II|50000|
-|18|Amethyst II|50000|
-
-|5|...|...|
-|36|Mythical|Undefined/unknown|
+|1|Beginner|Undefined|None|None|
+|2|Bronze I|500|None|10XP; 120 coins|
+|3|Bronze II|1000|None|10XP; 200 coins|
+|4|Bronze III|1500|At the Starting Line|250Xp; 500 coins|
+|5|Sliver I|2000|None|20XP; 270 coins|
+|6|Sliver II|3000|None|25XP; 270 coins|
+|7|Sliver III|4000|Metal Crusher|250XP; 550 coins|
+|8|Gold I|5000|||
+|9|Gold II|7500|||
+|10|Diamond I|10000|||
+|11|Diamond II|12000|||
+|12|Diamond III|15000|||
+|13|Plantium I|17500|||
+|14|Plantium II|20000|||
+|15|Plantium III|25000|||
+|16|Plantium IV|30000|||
+|17|Amethyst I|40000|||
+|18|Amethyst II|50000|||
+|19|Amethyst III|65000|||
+|20|Expert I|80000|||
+|21|Expert II|100000|||
+|22|Master I|120000|||
+|23|Master II|150000|||
+|24|Emerald I|195000|||
+|25|Emerald II|230000|||
+|26|Tuff|275000|||
+|27|King|346000|||
+|28|Demonic|500000|||
+|29|Legend I|780000|||
+|30|Legend II|1200000|||
+|31|Legend III|1782000|||
+|32|Legend IV|2748000|||
+|33|Ruby I|16777216|||
+|34|Ruby II|33554432|||
+|35|Ruby III|67108864|||
+|37|Mythical|Undefined/unknown|||
