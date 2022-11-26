@@ -55,26 +55,26 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 ## Player Ranks (unbalanced)
 This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game (not counting Beginner rank). Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
 
-Note that the table is unfinished and will be updated to match the current updates. Soon it will also be finished for you all to read 👍 
+Note that the table is unfinished and will be updated to match the current updates. Soon it will also be finished for you all to read 👍. Yes, the reward estimations are also (will be) changed depending whether I'd like to keep it like that or not. Changes will be made to the official snapshots when I have time, cuz I have schools too (I also hate schools, mostly).
 
 |Rank ID|Rank Name|XP to unlock|Achievement earned|Reward (estimation)|
 |---|---|---|---|---|
 |1|Beginner|Undefined|None|None|
 |2|Bronze I|500|None|10XP; 120 coins|
 |3|Bronze II|1000|None|10XP; 200 coins|
-|4|Bronze III|1500|**At the Starting Line**|250Xp; 500 coins|
+|4|Bronze III|1500|**At the Starting Line**|**250Xp; 500 coins**|
 |5|Sliver I|2000|None|20XP; 270 coins|
 |6|Sliver II|3000|None|25XP; 270 coins|
-|7|Sliver III|4000|**Metal Crusher**|250XP; 550 coins|
-|8|Gold I|5000|||
-|9|Gold II|7500|||
-|10|Diamond I|10000|||
-|11|Diamond II|12000|||
-|12|Diamond III|15000|||
-|13|Plantium I|17500|||
-|14|Plantium II|20000|||
-|15|Plantium III|25000|||
-|16|Plantium IV|30000|||
+|7|Sliver III|4000|**Metal Crusher**|**250XP; 550 coins**|
+|8|Gold I|5000|None|25XP; 280 coins|
+|9|Gold II|7500|**Oh Shiny**|**250XP; 600 coins**|
+|10|Diamond I|10000|None|30XP; 300 coins|
+|11|Diamond II|12000|None|30XP; 300 coins|
+|12|Diamond III|15000|**Diamonds Business**|**270XP; 1000 coins; 5 gems**|
+|13|Plantium I|17500|None|Can't tell rn, thinking too much|
+|14|Plantium II|20000|None|Can't tell rn, thinking too much|
+|15|Plantium III|25000|None|Can't tell rn, thinking too much|
+|16|Plantium IV|30000|**Titan Blades**|**300XP; 1200 coins**|
 |17|Amethyst I|40000|||
 |18|Amethyst II|50000|||
 |19|Amethyst III|65000|||
@@ -94,4 +94,4 @@ Note that the table is unfinished and will be updated to match the current updat
 |33|Ruby I|16777216|||
 |34|Ruby II|33554432|||
 |35|Ruby III|67108864|||
-|37|Mythical|Undefined/unknown|||
+|36|Mythical|Undefined/unknown|**Ruins of Despair**|**No XP; No coins; "A few" gems probably**|
