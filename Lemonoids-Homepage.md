@@ -1,6 +1,4 @@
-> NOTE: This page is being updated to match the current version of the game (Snapshot 01w06a-build5) so if there were any mistakes or there is 
-> something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please 
-> don't get angry on me xD)
+> NOTE: This page is being updated to match the current version of the game (Snapshot 01w06a-build5 and future updates) so if there were any mistakes or there is something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please don't get angry on me xD)
 ***
 
 # Lemonoids 2
@@ -53,7 +51,7 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | 14 | Twitter Hunter | Collect 100K coins |
 
 ## Player Ranks (unbalanced)
-This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game (not counting Beginner rank). Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will rebalance it once I patched some more bugs in the game. Just know the basics first :)
+This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game (not counting Beginner rank). Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will completely rebalance it once I patched some more bugs in the game. Just know the basics first :)
 
 Note that the table is unfinished and will be updated to match the current updates. Soon it will also be finished for you all to read 👍. Yes, the reward estimations are also (will be) changed depending whether I'd like to keep it like that or not. Changes will be made to the official snapshots when I have time, cuz I have schools too (I also hate schools, mostly).
 
@@ -71,27 +69,59 @@ Note that the table is unfinished and will be updated to match the current updat
 |10|Diamond I|10000|None|30XP; 300 coins|
 |11|Diamond II|12000|None|30XP; 300 coins|
 |12|Diamond III|15000|**Diamonds Business**|**270XP; 1000 coins; 5 gems**|
-|13|Plantium I|17500|None|Can't tell rn, thinking too much|
-|14|Plantium II|20000|None|Can't tell rn, thinking too much|
-|15|Plantium III|25000|None|Can't tell rn, thinking too much|
-|16|Plantium IV|30000|**Titan Blades**|**300XP; 1200 coins**|
-|17|Amethyst I|40000|||
-|18|Amethyst II|50000|||
-|19|Amethyst III|65000|||
-|20|Expert I|80000|||
-|21|Expert II|100000|||
-|22|Master I|120000|||
-|23|Master II|150000|||
-|24|Emerald I|195000|||
-|25|Emerald II|230000|||
-|26|Tuff|275000|||
-|27|King|346000|||
-|28|Demonic|500000|||
-|29|Legend I|780000|||
-|30|Legend II|1200000|||
-|31|Legend III|1782000|||
-|32|Legend IV|2748000|||
-|33|Ruby I|16777216|||
-|34|Ruby II|33554432|||
-|35|Ruby III|67108864|||
-|36|Mythical|Undefined/unknown|**Ruins of Despair**|**No XP; No coins; "A few" gems probably**|
+|13|Plantium I|17500|None|35XP; 320 coins|
+|14|Plantium II|20000|None|35XP; 320 coins|
+|15|Plantium III|25000|None|40XP; 340 coins|
+|16|Plantium IV|30000|**Titan Blades**|**300XP; 1200 coins; 10 gems**|
+|17|Amethyst I|40000|None|40XP; 340 coins|
+|18|Amethyst II|50000|None|40XP; 350 coins|
+|19|Amethyst III|65000|**Lemonoid Astronaut**|**350XP; 1700 coins; 5 gems**|
+|20|Expert I|80000|None|40XP; 370 coins; 2 gems|
+|21|Expert II|100000|**A piece of Cake**|**400XP; 1900 coins; 15 gems**|
+|22|Master I|120000|None|40XP; 400 coins; 2 gems|
+|23|Master II|150000|**Lemonoid Dominator**|**430XP; 2300 coins; 20 gems**|
+|24|Emerald I|195000|None|50XP; 500 coins; 2 gems|
+|25|Emerald II|230000|**Lemonoid Blaster**|**470XP; 2700 coins; 20 gems**|
+|26|Tuff|275000|**Lemonoid Terminator**|**500XP; 3500 coins; 20 gems**|
+|27|King|346000|**Command Abuser**|**500XP; 4000 coins; 25 gems**|
+|28|Demonic|500000|**Demonic Crusher**|**500XP; 5000 coins; 25 gems**|
+|29|Legend I|780000|None|50XP; 500 coins; 2 gems|
+|30|Legend II|1200000|None|50XP; 500 coins; 2 gems|
+|31|Legend III|1782000|None|50XP; 500 coins; 2 gems|
+|32|Legend IV|2748000|**Legends Never Die**|**500XP; 10000 coins; 25 gems**|
+|33|Ruby I|16777216|None|50XP; 500 coins; 2 gems|
+|34|Ruby II|33554432|None|50XP; 500 coins; 2 gems|
+|35|Ruby III|67108864|**The Bloodbath**|**500XP; 20000 coins; 75 gems**|
+|36|Mythical|Undefined/unknown|**Ruins of Despair**|**No XP; 50000 coins; 150 gems**|
+
+## Player Skins
+Not much to say here, but here's what I got for the feature as of now. You go to the Shop, invest your money to buy a skin, click on it to equip it, and done. You customized your appearance. But that's still not enough. In the future, I may invest some more of my brain neurons into the test to see if I can make an actual "super  customizable skin editor" for the player. Most of the stuffs for it are mentioned here:
+* First, a +200 color set for the player (color effect block lol)
+* Second, separating the engine (rocket) and the main (base) colors
+* Third, some set of extra details (wings, head, etc) for the ship
+* Fourth, customizable laser and trail skins
+* Fifth, opacity/glow (darkness)/trail size editor
+
+Maybe more than this, but I only have limited skills on Scratch, so no I guess xD
+
+## Save Code & Account Creation
+Ah yes, the infamous feature that most of the game and app has. Create an account, sync your data via the cloud server, and avoiding the loss of the progress in there. Multiple accounts doesn't matter, you can create an **infinite amount** of them. This has to be one of the most important feature no game or app in this entire world can miss. Just like this project. So, let me explain how this works in a really, really, really time-consuming period
+
+So, first of all, the save code is generated once you create an account. To create an account, start the game, then click "Create". You will be sent to the account creation page. Enter your username, make an password then click "Confirm" to proceed. Bam, you're done, the account was created successfully! There are some limitations, such as:
+* Username can't be more than 20 characters long
+* Username can't contain special characters (eg. brackets, comma, quotes, punctuations)
+* Password must have at least 3-26 characters, no special ones.
+
+After you've created your account, you can create another one by clicking on "Settings" => "Account Management" => "Create another". The thing here is, saving it to the could variable server is a pain due to the 255 cloud variable limit on Scratch. Cloud lists can fix that, but I'm not entirely sure if it will work or not, so I'll stick to limiting the amount of accounts you can make, which is 6. "Defend Earth" (a game also by me) can store up to **9 accounts**, but there are some issues with the save & load management. So yeah, no, you can't create more than 6 accounts for now.
+
+Second, once the account is created, it will generate a save code that automatically saves your data in there. This is how the string looks: "username_totalkills_totalmoney_currentmoney_rankxp_ranklevel_memershiplevel_shiplevel_[boughtskins]_[earnedachievements]". Each of the data types are separated with underscores and are skipped during the data splitting part once you login to an specific account. Here's how the data from your account is loaded when you login:
+1. Checks if one of the save codes contains the account username you've typed
+2. If there's one, load in the save code to check
+3. Begin splitting the data then add each of them to an list as a separate item (for each data type)
+4. Add each items to the corresponding variables (eg. username goes to (username) variable, money goes to (#money) variable)
+5. All data of the save code are extracted and loaded in perfectly (process ended)
+
+For now, it feels a little bit empty, but at least you can playtest the latest version of the game to check it out and in the meantime, you can give me some feedbacks to improve it. I'd be happy to see what you requested for me. Anyways, let's move on
+
+## Story Mode (future updates)
+Eh, I will talk aboout this soon :) Bye!
