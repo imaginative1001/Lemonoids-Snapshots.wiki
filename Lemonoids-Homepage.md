@@ -124,4 +124,4 @@ Second, once the account is created, it will generate a save code that automatic
 For now, it feels a little bit empty, but at least you can playtest the latest version of the game to check it out and in the meantime, you can give me some feedbacks to improve it. I'd be happy to see what you requested for me. Anyways, let's move on
 
 ## Story Mode (future updates)
-Eh, I will talk aboout this soon :) Bye!
+Eh, I will talk about this soon :) Bye!
