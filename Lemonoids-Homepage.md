@@ -50,6 +50,8 @@ This feature is self-explanatory. To access it, click on the trophy button on th
 | 13 | Lemonoid Billionaire | Collect 50K coins |
 | 14 | Twitter Hunter | Collect 100K coins |
 
+I will call this unfinished, since I'm planning to add more of these because, well it's REALLY empty rn.
+
 ## Player Ranks (unbalanced)
 This feature is what you may have seen in most of the other games, where you have to complete different **quests/goals/achievements/stages/...** to gain **XP**, then level up to race with other players on the leaderborad, or for other purposes, such as unlocking new stuffs and features, unblocking new lands, and more. In this game, the player rank functions the same as that, and there are also a total of 36 ranks in-game (not counting Beginner rank). Completing them gives you special achievements along with some additional rewards (in the future). Don't ask me any questions here because I will completely rebalance it once I patched some more bugs in the game. Just know the basics first :)
 
@@ -121,7 +123,22 @@ Second, once the account is created, it will generate a save code that automatic
 4. Add each items to the corresponding variables (eg. username goes to (username) variable, money goes to (#money) variable)
 5. All data of the save code are extracted and loaded in perfectly (process ended)
 
-For now, it feels a little bit empty, but at least you can playtest the latest version of the game to check it out and in the meantime, you can give me some feedbacks to improve it. I'd be happy to see what you requested for me. Anyways, let's move on
+For now, it feels a little bit empty, but at least you can playtest the latest version of the game to check it out and in the meantime, you can give me some feedbacks to improve it. I'd be happy to see what you requested for me. Anyways, yeah whatever.
 
 ## Story Mode (future updates)
-Eh, I will talk about this soon :) Bye!
+This is a different mode compared to the normal "Endless Mode" (the Singleplayer/Multiplayer modes). There will be 2 chapters, each one has 10 levels to walkthrough. The stages will get harder and harder the more you progress. All individual level has special rewards after you beat it.
+Note that you can recomplete the stages to earn extra rewards (that is, if you got a higher score than last time, and the amount of reward you get depends on how good you did on that stage, yeah it's self-explanatory)
+
+For example, you just beat Stage 1. It's an easy level, so the reward will not be much. You should've get somewhere from 100-225 coins depending on the score (which I will explain later).
+
+Here is a small estimation for the rewards and the stage's difficulty (for chapter 1) as for now. This list is unfinished and changes are subjected to happen at any time:
+
+|Stage Number|Difficulty|Estimated reward (depending on best score)|
+|---|---|---|
+|1|Easy|100-225 coins|
+|2|Easy|150-300 coins, 1 gem|
+|3|Intermediate|200-500 coins, 1-2 gems|
+|4|Normal|200-500 coins, 1-2 gems|
+|5|Normal|300-700 coins, 1-3 gems|
+
+All of the other stages will be here later! Goodbye lol.
