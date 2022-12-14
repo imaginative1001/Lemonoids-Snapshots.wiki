@@ -1,8 +1,8 @@
 > NOTE: This page is being updated to match the current version of the game (Snapshot 01w06a-build5 and future updates) so if there were any mistakes or there is something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please don't get angry on me xD)
 ***
 
-# Lemonoids 2
-A simple fan-made game that I made when I was in secondary school. Most of the ideas are taking inspiration of Griffpatch and the rest are by myself. There's not much effort put into this game, but yeah, you know that the reason I joined GitHub was because this. If you want to know more about how this game works, this is the place. Here I wrote all the information about this project, explaining how most of the features work, and answering some of the questions that you may have been thinking about it.
+# Lemonoids 2 - Concept
+Lemonoids is a simple fan-made game that I made when I was in secondary school. Most of the ideas are taking inspiration of Griffpatch and the rest are by myself. There's not much effort put into this game, but yeah, you know that the reason I joined GitHub was because this. If you want to know more about how this game works, this is the place. Here I wrote all the information about this project, explaining how most of the features work, and answering some of the questions that you may have been thinking about it.
 
 There are a few different categories that I'll be going through in this page:
 * Game Instructions
