@@ -12,6 +12,10 @@ There are a few different categories that I'll be going through in this page:
 * Save Code & Account Creation
 * Story Mode (future updates)
 
+If you want to play it, consider download one of the snapshots or install it using this file:
+
+**https://drive.google.com/file/d/1Wwhdt_tkQl75_DDvRZHe4c_Ibjxsfh36/view?usp=share_link**
+
 ## Game Instructions
 It wasn't worth to mention it here because the game is so simple, but I'ma talk about it again for you guys.
 
@@ -140,5 +144,10 @@ Here is a small estimation for the rewards and the stage's difficulty (for chapt
 |3|Intermediate|200-500 coins, 1-2 gems|
 |4|Normal|200-500 coins, 1-2 gems|
 |5|Normal|300-700 coins, 1-3 gems|
+|6|Hard|300-700 coins, 1-3 gems|
+|7|Hard|300-700 coins, 1-3 gems|
+|8|Insane|500-1500 coins, 1-4 gems|
+|9|Extreme|500-1500 coins, 1-5 gems|
+|10|Final Boss|500-2250 coins, 2-10 gems|
 
-All of the other stages will be here later! Goodbye lol.
+Goodbye lol.
