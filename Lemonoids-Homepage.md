@@ -11,6 +11,7 @@ There are a few different categories that I'll be going through in this page:
 * Player Skins
 * Save Code & Account Creation
 * Story Mode (future updates)
+* Special Abilities (future updates)
 
 If you want to play it, consider download one of the snapshots or install it using this file:
 
@@ -149,5 +150,8 @@ Here is a small estimation for the rewards and the stage's difficulty (for chapt
 |8|Insane|500-1500 coins, 1-4 gems|
 |9|Extreme|500-1500 coins, 1-5 gems|
 |10|Final Boss|500-2250 coins, 2-10 gems|
+
+## Special Abilities (future updates)
+I will go into this later
 
 Goodbye lol.
