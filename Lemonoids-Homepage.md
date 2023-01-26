@@ -1,4 +1,4 @@
-> NOTE: This page is being updated to match the current version of the game (Snapshot 01w06a-build5 and future updates) so if there were any mistakes or there is something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please don't get angry on me xD)
+> NOTE: This page is being updated to match the current version of the game (Snapshot 01w07a GUI-build3.2 and future updates) so if there were any mistakes or there is something missing in the wiki, I will try to correct that as soon as possible (also my English is a little bit bad since I'm Vietnamese please don't get angry on me xD)
 ***
 
 # Lemonoids 2 - Concept
@@ -16,6 +16,8 @@ There are a few different categories that I'll be going through in this page:
 If you want to play it, consider download one of the snapshots or install it using this file:
 
 **https://drive.google.com/file/d/1Wwhdt_tkQl75_DDvRZHe4c_Ibjxsfh36/view?usp=share_link**
+
+This is not the newest version, they will come after a short while!
 
 ## Game Instructions
 It wasn't worth to mention it here because the game is so simple, but I'ma talk about it again for you guys.
@@ -73,9 +75,9 @@ Note that the table is unfinished and will be updated to match the current updat
 |7|Sliver III|4000|**Metal Crusher**|**250XP; 550 coins**|
 |8|Gold I|5000|None|25XP; 280 coins|
 |9|Gold II|7500|**Oh Shiny**|**250XP; 600 coins**|
-|10|Diamond I|10000|None|30XP; 300 coins|
-|11|Diamond II|12000|None|30XP; 300 coins|
-|12|Diamond III|15000|**Diamonds Business**|**270XP; 1000 coins; 5 gems**|
+|10|Diamond I|9000|None|30XP; 300 coins|
+|11|Diamond II|11000|None|30XP; 300 coins|
+|12|Diamond III|14000|**Diamonds Business**|**270XP; 1000 coins; 5 gems**|
 |13|Plantium I|17500|None|35XP; 320 coins|
 |14|Plantium II|20000|None|35XP; 320 coins|
 |15|Plantium III|25000|None|40XP; 340 coins|
@@ -90,15 +92,15 @@ Note that the table is unfinished and will be updated to match the current updat
 |24|Emerald I|195000|None|50XP; 500 coins; 2 gems|
 |25|Emerald II|230000|**Lemonoid Blaster**|**470XP; 2700 coins; 20 gems**|
 |26|Tuff|275000|**Lemonoid Terminator**|**500XP; 3500 coins; 20 gems**|
-|27|King|346000|**Command Abuser**|**500XP; 4000 coins; 25 gems**|
+|27|King|350000|**Command Abuser**|**500XP; 4000 coins; 25 gems**|
 |28|Demonic|500000|**Demonic Crusher**|**500XP; 5000 coins; 25 gems**|
 |29|Legend I|780000|None|50XP; 500 coins; 2 gems|
 |30|Legend II|1200000|None|50XP; 500 coins; 2 gems|
-|31|Legend III|1782000|None|50XP; 500 coins; 2 gems|
-|32|Legend IV|2748000|**Legends Never Die**|**500XP; 10000 coins; 25 gems**|
-|33|Ruby I|16777216|None|50XP; 500 coins; 2 gems|
-|34|Ruby II|33554432|None|50XP; 500 coins; 2 gems|
-|35|Ruby III|67108864|**The Bloodbath**|**500XP; 20000 coins; 75 gems**|
+|31|Legend III|175000|None|50XP; 500 coins; 2 gems|
+|32|Legend IV|230000|**Legends Never Die**|**500XP; 10000 coins; 25 gems**|
+|33|Ruby I|400000|None|50XP; 500 coins; 2 gems|
+|34|Ruby II|700000|None|50XP; 500 coins; 2 gems|
+|35|Ruby III|1000000|**The Bloodbath**|**500XP; 20000 coins; 75 gems**|
 |36|Mythical|Undefined/unknown|**Ruins of Despair**|**No XP; 50000 coins; 150 gems**|
 
 ## Player Skins
@@ -128,13 +130,11 @@ Second, once the account is created, it will generate a save code that automatic
 4. Add each items to the corresponding variables (eg. username goes to (username) variable, money goes to (#money) variable)
 5. All data of the save code are extracted and loaded in perfectly (process ended)
 
-For now, it feels a little bit empty, but at least you can playtest the latest version of the game to check it out and in the meantime, you can give me some feedbacks to improve it. I'd be happy to see what you requested for me. Anyways, yeah whatever.
+For now, it feels a little bit empty, but at least you can playtest the latest version of the game to check it out. And in the meantime, you can give me some feedbacks to improve it. I'd like to see what you requested for me. Anyways, yeah whatever.
 
 ## Story Mode (future updates)
 This is a different mode compared to the normal "Endless Mode" (the Singleplayer/Multiplayer modes). There will be 2 chapters, each one has 10 levels to walkthrough. The stages will get harder and harder the more you progress. All individual level has special rewards after you beat it.
 Note that you can recomplete the stages to earn extra rewards (that is, if you got a higher score than last time, and the amount of reward you get depends on how good you did on that stage, yeah it's self-explanatory)
-
-For example, you just beat Stage 1. It's an easy level, so the reward will not be much. You should've get somewhere from 100-225 coins depending on the score (which I will explain later).
 
 Here is a small estimation for the rewards and the stage's difficulty (for chapter 1) as for now. This list is unfinished and changes are subjected to happen at any time:
 
@@ -152,6 +152,31 @@ Here is a small estimation for the rewards and the stage's difficulty (for chapt
 |10|Final Boss|500-2250 coins, 2-10 gems|
 
 ## Special Abilities (future updates)
-I will go into this later
+This is a feature different from the Player Ship Upgrader menu. You can buy an item in the Abilities Shop then equip it to increase your ship's strength! There are 3 slots for the player, each comes with a different type of ability you can hold in that slot. Membership tickets can let you have 1 extra ability slot to equip type 4 abilities, which are super powerful in some cases.
+
+Here is the tablelist of the ability slots type:
+
+|Slot|Type|Locked via Membership|
+|---|---|---|
+|1|Ship's Attack|No|
+|2|Ship's Defense|No|
+|3|Ship's Health|No|
+|4|Ship's Resource Farm|Yes|
+
+The current abilities now are as follows:
+
+|Ability ID|Name|Rank|Description|Locked via Membership|Type|
+|---|---|---|---|---|---|
+|1|Double Shooter|Common|Lets you fire two lasers at once. Fire rate doesn't change, but adds extra damage to the opponent|No|1|
+|2|Triple Shooter|Common|Lets you fire three lasers at once. Fire rate doesn't change, but adds extra damage to the opponent|No|1|
+|3|Single Shot|Common|Shoot with a single bullet, but fire rate is smaller. Bullet damage is higher and can be fatal|No|1|
+|4|Rapid Shooter|Common|Shoot with a single bullet, but fire rate is higher and can also be fatal in some cases. Damage doesn't increase|No|1|
+|5|Explosive Matters|Uncommon|Chance to have an explosive bullet. These, when in contact with the enemy can blow up and insta-kill it|No|1|
+|6|Snpier's Arsenal|Uncommon|Bullets become longer, and more fatal. Can pierce through 1 enemy. Fire rate is slower for some reason|No|1|
+|7|Multi-Acclerator Engine|Epic|When the player touches a lemon, it will also damage the lemon too. Can be slightly fatal|Level 4|3|
+|8|Shielded Astronaut|Uncommon|When the player touches a lemon, the lemon instantly gets killed and makes the player immortal for 3 secs. One time use per match|No|2|
+|9|Rapid Multiplyer|Rare|Shoot with double bullets, but fire rate is higher and can also be fatal in some cases. Damage is doubled, too|Level 1|1|
+|10|Spinning Orbitory|Rare|Shoots a massive bullet. These can deal huge amounts of damage and blow up at some point|Level 1|1|
+|11|Regenerating Beats|Epic|Regenerates a fraction of your max health within 2 secs. Can be exteremely powerful|Level 4|3|
 
 Goodbye lol.
